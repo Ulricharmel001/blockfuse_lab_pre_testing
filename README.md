@@ -10,8 +10,7 @@ and updating tasks via JSON.
 - `POST /create/` – Create a new task  
 - `POST /<id>/update/` – Update a task  
 
-Invalid HTTP methods return:  
-```json
+Invalid HTTP methods return:
 {"error": "Invalid HTTP method"}.
 
 
@@ -22,7 +21,7 @@ Invalid HTTP methods return:
 
 A simple Python solution to find the **length of the longest substring without repeating characters** in a string.  
 
----
+
 
 ## How it works
 
