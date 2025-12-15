@@ -14,3 +14,18 @@ Invalid HTTP methods return:
 ```json
 {"error": "Invalid HTTP method"}
 
+
+# Task 2
+
+# Longest Substring Without Repeating Characters
+
+A simple Python solution to find the **length of the longest substring without repeating characters** in a string.  
+
+---
+
+## How it works
+
+- Looks for the **longest contiguous substring** with all unique characters.
+- Uses a **dictionary** to track characters and a **sliding window** approach.
+
+
