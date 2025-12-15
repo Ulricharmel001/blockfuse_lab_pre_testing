@@ -12,7 +12,8 @@ and updating tasks via JSON.
 
 Invalid HTTP methods return:  
 ```json
-{"error": "Invalid HTTP method"}
+{"error": "Invalid HTTP method"}.
+
 
 
 # Task 2
@@ -26,6 +27,6 @@ A simple Python solution to find the **length of the longest substring without r
 ## How it works
 
 - Looks for the **longest contiguous substring** with all unique characters.
-- Uses a **dictionary** to track characters and a **sliding window** approach.
+- Uses a **dictionary** to track characters 
 
 
